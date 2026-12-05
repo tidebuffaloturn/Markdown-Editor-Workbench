@@ -30,14 +30,14 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[maredim.moltora.com](https://maredim.moltora.com/)** |
-| **Full URL** | `https://maredim.moltora.com/` |
+| **Direct link** | **[maredim.hoilroi.top](https://maredim.hoilroi.top/)** |
+| **Full URL** | `https://maredim.hoilroi.top/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[maredim.moltora.com](https://maredim.moltora.com/)** in your browser
+1. Open **[maredim.hoilroi.top](https://maredim.hoilroi.top/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Launch from Start menu or tray icon
